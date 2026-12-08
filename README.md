@@ -9,4 +9,4 @@ An interactive dark-mode sorting algorithms visualizer built with vanilla HTML, 
 - **Bubble Sort** — $O(n^2)$
 - **Selection Sort** — $O(n^2)$
 - **Insertion Sort** — $O(n^2)$
-- **Quick Sort** — $O(n \log n)$
+- **Quick Sort** — $O(n \log n)$ on average, $O(n^2)$ in the worst case
